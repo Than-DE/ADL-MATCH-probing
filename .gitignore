@@ -1,0 +1,15 @@
+data/
+results/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# kept locally, not shared: the paper, figures and the code that builds them
+paper/
+schematics/
+animations/
+results_21p/
+explore.ipynb
+code/paper.py
+code/fig_level.py
